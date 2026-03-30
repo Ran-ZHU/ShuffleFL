@@ -1,0 +1,35 @@
+{
+	"if_shuffling": "true",
+
+	"load_client_dict": "false",
+
+	"type": "femnist",
+
+	"model_name": "femnist_cnn",
+
+	"comm_mobility": "true",
+
+	"comm_reduce_rate": 0.005,
+
+	"no_users": 20,
+
+	"no_models": 100,
+
+	"balance_weight": 10,
+
+	"selection_rate": 0.2,
+
+	"concentration_device": 0.5,
+
+	"global_epochs": 150,
+
+	"local_epochs": 5,
+
+	"lr": 0.001,
+
+	"seed": 345,
+
+	"loss": "sce",
+
+	"record_file_name": "./outputs/shuffle_125.csv"
+}
